@@ -1,0 +1,16 @@
+{
+  "name": "sovra-grok",
+  "version": "0.1.0",
+  "description": "Let Grok, xAI's coding helper, do the coding in your Sovra projects. Sovra installs it, signs you in with xAI and checks it works; you choose it under More in any Code project. Every change is shown, asks first the way Sovra's own helper does, and can be undone.",
+  "homepage": "https://github.com/Sovra-AI/sovra-grok",
+  "repository": "https://github.com/Sovra-AI/sovra-grok",
+  "license": "MIT",
+  "keywords": [
+    "sovra",
+    "coding",
+    "agent-client-protocol",
+    "grok",
+    "grok-build",
+    "xai"
+  ]
+}
